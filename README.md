@@ -16,8 +16,12 @@
 - 📥 **Offline mode**: download tracks and listen with no signal.
 - ✨ Personalized home feed, artist and album pages, library, playlists, sleep timer, lock screen and iOS media controls.
 
+## Download
+- **[⬇️ Download Onde (ZIP)](https://github.com/Leadsgabriel26/onde/releases/latest/download/Onde-source.zip)**, or click the green **Code → Download ZIP** button above.
+- Or clone it: `git clone https://github.com/Leadsgabriel26/onde.git`
+
 ## Getting started
-1. Open `Onde.xcodeproj` (Xcode 16 or later).
+1. Unzip, then open `Onde.xcodeproj` (Xcode 16 or later).
 2. In **Signing & Capabilities**, pick your team and change the Bundle Identifier if needed.
 3. Run on your iPhone or a simulator (⌘R).
 
