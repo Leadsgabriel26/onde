@@ -1,30 +1,30 @@
 <p align="center"><img src="Onde/Assets.xcassets/AppIcon.appiconset/icon-1024.png" width="120" alt="Onde"></p>
 <h1 align="center">Onde</h1>
-<p align="center"><b>Toute ta musique. Sans attendre.</b><br>Lecteur de musique pour iPhone, 100 % SwiftUI, pensé pour iOS 26.</p>
+<p align="center"><b>All your music. Zero wait.</b><br>A music player for iPhone, 100% SwiftUI, built for iOS 26.</p>
 
 <p align="center">
   <img src="docs/1-home.png" width="19%"> <img src="docs/2-player.png" width="19%"> <img src="docs/3-lyrics.png" width="19%"> <img src="docs/4-radio.png" width="19%"> <img src="docs/5-artist.png" width="19%">
 </p>
 
-🎬 Vidéo de présentation : [docs/onde-showcase.mp4](docs/onde-showcase.mp4)
+🎬 Demo video: [docs/onde-showcase.mp4](docs/onde-showcase.mp4)
 
-## Fonctionnalités
-- ⚡ **Lecture instantanée** : premier son en moins d'une seconde (préchargement, AVQueuePlayer sans blanc entre les titres, repli HLS automatique).
-- 🎚️ **AutoMix** : fondu enchaîné calé sur le tempo (détection du BPM, alignement sur les temps).
-- 🎤 **Paroles synchronisées** mot à mot.
-- 📻 **Radios en direct** avec le titre en cours.
-- 📥 **Hors ligne** : télécharge tes titres et écoute sans réseau.
-- ✨ Accueil « Pour toi », pages artiste et album, bibliothèque, playlists, minuteur de sommeil, écran verrouillé et contrôles iOS.
+## Features
+- ⚡ **Instant playback**: first sound in under a second (stream preloading, gapless AVQueuePlayer, automatic HLS fallback).
+- 🎚️ **AutoMix**: beat-matched crossfades (BPM detection, transitions aligned on the beat).
+- 🎤 **Word-by-word synced lyrics**.
+- 📻 **37 live radio stations** with the song now playing.
+- 📥 **Offline mode**: download tracks and listen with no signal.
+- ✨ Personalized home feed, artist and album pages, library, playlists, sleep timer, lock screen and iOS media controls.
 
-## Lancer le projet
-1. Ouvre `Onde.xcodeproj` (Xcode 16 ou plus récent).
-2. Onglet **Signing & Capabilities** : choisis ton équipe et, si besoin, change le Bundle Identifier.
-3. Lance sur ton iPhone ou un simulateur (⌘R).
+## Getting started
+1. Open `Onde.xcodeproj` (Xcode 16 or later).
+2. In **Signing & Capabilities**, pick your team and change the Bundle Identifier if needed.
+3. Run on your iPhone or a simulator (⌘R).
 
-Détails techniques : voir [LISEZ-MOI.md](LISEZ-MOI.md).
+The app interface is currently in French. Technical notes (French): [LISEZ-MOI.md](LISEZ-MOI.md).
 
-## Avertissement
-Projet personnel et non officiel, sans lien avec YouTube, Google ni les radios citées. Les noms et logos appartiennent à leurs propriétaires respectifs.
+## Disclaimer
+Personal, unofficial project. Not affiliated with YouTube, Google or any of the radio stations listed. Names and logos belong to their respective owners.
 
 ---
-👨‍💻 **Tu veux une app comme celle-ci ?** Je développe des applications iOS et Android sur mesure : écris-moi en DM sur X.
+👨‍💻 **Want an app like this?** I build custom iOS and Android apps. DM me on X: [@dev_appjo](https://x.com/dev_appjo)
