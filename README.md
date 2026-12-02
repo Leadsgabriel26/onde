@@ -6,7 +6,7 @@
   <img src="docs/1-home.png" width="19%"> <img src="docs/2-player.png" width="19%"> <img src="docs/3-lyrics.png" width="19%"> <img src="docs/4-radio.png" width="19%"> <img src="docs/5-artist.png" width="19%">
 </p>
 
-🎬 Demo video: [docs/onde-showcase.mp4](docs/onde-showcase.mp4)
+🎬 Launch film (with sound): [docs/onde-showcase.mp4](docs/onde-showcase.mp4)
 
 ## Features
 - ⚡ **Instant playback**: first sound in under a second (stream preloading, gapless AVQueuePlayer, automatic HLS fallback).
