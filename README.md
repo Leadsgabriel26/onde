@@ -31,4 +31,4 @@ The app interface is currently in French. Technical notes (French): [LISEZ-MOI.m
 Personal, unofficial project. Not affiliated with YouTube, Google or any of the radio stations listed. Names and logos belong to their respective owners.
 
 ---
-👨‍💻 **Want an app like this?** I build custom iOS and Android apps. DM me on X: [@dev_appjo](https://x.com/dev_appjo)
+👨‍💻 **Want an app like this?** I build custom iOS and Android apps. DM me on X: [@dev_appjo](https://x.com/dev_appjo), or get a free quote (in French) on [digitalise-ton-business.fr](https://digitalise-ton-business.fr/).
